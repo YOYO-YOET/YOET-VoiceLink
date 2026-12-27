@@ -1,6 +1,6 @@
 # YOET VoiceLink
 
-> 实时语音、屏幕与图片翻译的 Android 应用  
+> 在 Android 上把麦克风收录的对话翻译成悬浮字幕，也能框选屏幕上的外文，或直接翻译相册图片和照片。字幕可以拖动，方便避开游戏按钮或视频画面。图片文字由 ML Kit 在本机识别，翻译需使用自己的 DeepSeek API 密钥。  
 > Real-time voice, screen, and image translation for Android
 
 [中文](#中文) · [English](#english)
